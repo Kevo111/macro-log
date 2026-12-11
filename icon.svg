@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#111315"/>
+  <!-- Three-segment macro ring (emerald, white, amber) -->
+  <circle cx="256" cy="256" r="144" fill="none" stroke="#22262a" stroke-width="38"/>
+  <!-- Emerald primary arc (~160 deg, top-right) -->
+  <path d="M 256 112 A 144 144 0 0 1 392 303" fill="none" stroke="#2e9e5b" stroke-width="38" stroke-linecap="round"/>
+  <!-- Crisp white arc (~110 deg, bottom-left) -->
+  <path d="M 358 358 A 144 144 0 0 1 131 328" fill="none" stroke="#ffffff" stroke-width="38" stroke-linecap="round"/>
+  <!-- Warm amber arc (~60 deg, top-left) -->
+  <path d="M 118 214 A 144 144 0 0 1 200 123" fill="none" stroke="#e3a43a" stroke-width="38" stroke-linecap="round"/>
+  <!-- Minimalist camera viewfinder brackets in center -->
+  <path d="M 206 232 L 206 210 L 228 210" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 284 210 L 306 210 L 306 232" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 206 280 L 206 302 L 228 302" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 284 302 L 306 302 L 306 280" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="256" cy="256" r="18" fill="#2e9e5b"/>
+</svg>
